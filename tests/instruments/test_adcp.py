@@ -113,7 +113,7 @@ def test_simulate_adcp(tmpdir, adcp_expedition) -> None:
             "depth": (
                 "depth",
                 [MAX_DEPTH, MIN_DEPTH],
-                {"units": "m", "axis": "Z", "positive": "down"},
+                {"units": "m", "axis": "Z", "positive": "up"},
             ),
             "lat": ("lat", lats, {"axis": "Y", "units": "degrees_north"}),
             "lon": ("lon", lons, {"axis": "X", "units": "degrees_east"}),

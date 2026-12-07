@@ -92,7 +92,7 @@ def create_fieldset(
         coords["depth"] = (
             ("depth"),
             np.array(depth_range),
-            {"units": "m", "axis": "Z", "positive": "down"},
+            {"units": "m", "axis": "Z", "positive": "up"},
         )
 
     ds_fields = xr.Dataset(data_vars=data_vars, coords=coords)

@@ -99,7 +99,7 @@ def create_fieldset(
             "depth": (
                 ("depth"),
                 np.array(depth_range),
-                {"units": "m", "axis": "Z", "positive": "down"},
+                {"units": "m", "axis": "Z", "positive": "up"},
             ),
             "time": (
                 ("time"),
