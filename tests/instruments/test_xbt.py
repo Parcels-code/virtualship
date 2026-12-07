@@ -96,7 +96,11 @@ def create_fieldset(
                 np.array(lat_range),
                 {"axis": "Y", "units": "degrees_north"},
             ),
-            "depth": (("depth"), np.array(depth_range)),
+            "depth": (
+                ("depth"),
+                np.array(depth_range),
+                {"units": "m", "axis": "Z", "positive": "down"},
+            ),
             "time": (
                 ("time"),
                 time_range,

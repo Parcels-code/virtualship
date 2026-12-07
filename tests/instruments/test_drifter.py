@@ -89,7 +89,11 @@ def create_fieldset(
         "time": (("time"), time_range, {"axis": "T"}),
     }
     if is_3d:
-        coords["depth"] = (("depth"), np.array(depth_range))
+        coords["depth"] = (
+            ("depth"),
+            np.array(depth_range),
+            {"units": "m", "axis": "Z", "positive": "down"},
+        )
 
     ds_fields = xr.Dataset(data_vars=data_vars, coords=coords)
 
