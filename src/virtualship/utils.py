@@ -316,7 +316,7 @@ def _get_bathy_data(from_data: Path | None = None) -> FieldSet:
             coordinates_selection_method="outside",
         )
 
-    # give a depth dimension and make bathymetry negative
+    # make bathymetry negative
     ds_bathymetry[VAR] = -ds_bathymetry[VAR]
 
     ds_fset = parcels.convert.copernicusmarine_to_sgrid(
