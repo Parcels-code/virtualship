@@ -3,7 +3,6 @@ name = "VirtualShip"
 preview = ["pixi-build"]
 channels = ["conda-forge"]
 platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
-exclude-newer = "5d" # security pre-caution against compromised packages
 requires-pixi = ">=0.82.1"
 
 [package]
@@ -31,7 +30,7 @@ pyyaml = "*"
 copernicusmarine = ">=2.2.2"
 yaspin = "*"
 textual = "*"
-parcels = ">=4"
+parcels = "==4.0.4"  # pin to specific version to avoid potential compatibility issues
 
 [dependencies]
 virtualship = { path = "." }
