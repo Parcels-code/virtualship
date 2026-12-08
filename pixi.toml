@@ -30,7 +30,7 @@ pyyaml = "*"
 copernicusmarine = ">=2.2.2"
 yaspin = "*"
 textual = "*"
-parcels = "==4.0.4"  # pin to specific version to avoid potential compatibility issues
+parcels = ">=4"
 
 [dependencies]
 virtualship = { path = "." }
