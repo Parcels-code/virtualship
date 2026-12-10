@@ -178,7 +178,7 @@ You can run your expedition simulation using the command:
 virtualship run EXPEDITION_NAME
 ```
 
-If this is your first time running VirtualShip, you will be prompted to enter your own Copernicus Marine Data Store credentials (these will be saved automatically for future use).
+If this is your first time running VirtualShip, you will be prompted to enter your own Copernicus Marine Data Store credentials (these will be saved automatically for future use). Enter your **username** (not email) and your password. **Note that you will not see your password when typing it in. This is normal!**
 
 Your command line output should look something like this...
 
