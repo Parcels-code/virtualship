@@ -46,7 +46,7 @@ You will need to register for **Copernicus Marine Service** account (see [here](
 
 ## 2) Set up your virtual machine
 
-You will be informed by your teacher if you will be using a cloud-based, pre-configured environment for VirtualShip (e.g., GitHub Codespaces) or if you should set up a local installation of the software. Please follow the instructions provided by your teacher to access your virtual machine accordingly.
+You will be informed by your teacher if you will be using a cloud-based, pre-configured environment for VirtualShip (e.g., GitHub Codespaces) or if you should set up a local installation of the software. Please follow the instructions provided by your teacher to access your virtual machine accordingly. See here if you want to [run VirtualShip on GitHub Codespaces](../user-profiles/learners/index.md#option-1-with-a-pre-configured-virtual-machine) or if you want to [install and run VirtualShip locally.](../user-profiles/learners/index.md#option-2-install-the-software-locally)
 
 ## 3) Expedition route planning
 
