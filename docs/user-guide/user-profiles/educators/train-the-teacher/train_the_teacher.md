@@ -83,7 +83,7 @@ All the videos, available on [YouTube](https://www.youtube.com/@VirtualShipClass
 ## Setting up a programming environment
 
 ```{tip}
-As mentioned in the [Lesson plans section](#lesson-plans), it is not necessary to use the `VirtualShip` software component as part of the VirtualShip Classroom. If this is the case, you can skip the next sections, and refer to the Open Education Resources mentioned in the relevant [example lesson plan](lesson_plans.md/#not-using-the-software).
+As mentioned in the [Lesson plans section](lesson_plans.md), it is not necessary to use the `VirtualShip` software component as part of the VirtualShip Classroom. If this is the case, you can skip the next sections, and refer to the Open Education Resources mentioned in the relevant [example lesson plan](lesson_plans.md/#not-using-the-software).
 
 ❗️ Please do still ask students to complete the end-of-course survey (see [below](#end-of-course-survey)) though so that we can collect feedback on their experience with the VirtualShip Classroom.
 ```
@@ -145,7 +145,7 @@ Below we provide a set of instructions which can be distributed to students, for
 Please don't hesitate to [get in touch](#feedback-support) if you have any problems with this approach or require additional support.
 ```
 
-##### A note on performance
+#### A note on performance
 
 ```{important}
 
@@ -164,7 +164,7 @@ For this reason, we highlight/recommend the following when using Codespaces for 
 
 ```
 
-##### Collaboration within groups
+#### Collaboration within groups
 
 _[This section is under development]_
 

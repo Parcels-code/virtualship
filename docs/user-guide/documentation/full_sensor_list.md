@@ -34,18 +34,18 @@ Trying to add a sensor to an instrument that does not support it will result in 
 |                                        | SALINITY           | Sea Water Salinity (off by default)                                                       | psu                                  | Physical       |
 | **XBT**                                | TEMPERATURE        | Sea Water Potential Temperature                                                           | °C                                   | Physical       |
 
-### Optional sensors
+## Optional sensors
 
 Some sensors are optional and are off by default (see the table above), because they are not standard on most deployments and/or they make simulations more computationally intensive. These optional sensors can be turned on in the `virtualship plan` tool or by adding them to the `sensors` list of the respective instrument configuration in `expedition.yaml`.
 
 The optional sensors for different instruments are:
 
-#### Argo floats
+### Argo floats
 
 - BGC sensors (oxygen, chlorophyll, nitrate, pH) are avaialble for the `ARGO_FLOAT` instrument but off by default.
 - Note, each extra sensor adds another variable for the simulation to load and sample, which can make the already-computationally intensive Argo float simulations even more intensive.
 - Only BGC variables that real-life [BGC-Argo](https://biogeochemical-argo.org/) floats measure are available for the Argo floats in VirtualShip.
 
-#### Drifters
+### Drifters
 
 - A `salinity` sensor is available but off by default for the `DRIFTER` instrument.

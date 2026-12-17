@@ -10,7 +10,7 @@ As outlined in the [Quickstart Guide](https://virtualship.readthedocs.io/en/late
 See the [for example...](#for-example) section for an example data download workflow.
 ```
 
-### Data requirements
+## Data requirements
 
 For pre-downloaded data, VirtualShip only supports daily and monthly resolution physical and biogeochemical data, along with a static bathymetry file.
 
@@ -26,7 +26,7 @@ In addition, all pre-downloaded data must be split into separate files per times
 
 Further, VirtualShip expects pre-downloaded data to be organised in a specific directory & filename structure within the specified local data directory. The expected structure is as outlined in the subsequent sections.
 
-#### Directory structure
+### Directory structure
 
 Assuming the local data directory (as supplied in the `--from-data` argument) is named `data/`, the expected subdirectory structure is:
 
@@ -38,7 +38,7 @@ Assuming the local data directory (as supplied in the `--from-data` argument) is
     └── phys # containing physical .nc files
 ```
 
-#### Filename conventions
+### Filename conventions
 
 Within these subdirectories, the expected filename conventions are:
 
@@ -67,7 +67,7 @@ See also our own [documentation](https://virtualship.readthedocs.io/en/latest/us
 **Monthly data**: the `DD` component of the date in the filename for monthly .nc files should always be `01`, representing the first day of the month. This ensures that a Parcels FieldSet can be generated under-the-hood which fully covers the expedition period from the start.
 ```
 
-#### Further assumptions
+### Further assumptions
 
 The following assumptions are also made about the data:
 
@@ -86,7 +86,7 @@ The following assumptions are also made about the data:
    - If you want to use pre-existing data with VirtualShip, which you may have accessed from a different source, it is possible to do so by restructuring and/or renaming your data files as necessary.
 2. The whole VirtualShip pre-downloaded data workflow should support global data or subsets thereof, provided the data files contain the necessary variables and are structured as outlined above.
 
-#### For example...
+### For example...
 
 Example Python code for automating the data download from Copernicus Marine can be found in [Example Copernicus Download](example_copernicus_download.ipynb).
 
