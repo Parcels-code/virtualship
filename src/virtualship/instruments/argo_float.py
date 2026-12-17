@@ -332,7 +332,7 @@ class ArgoFloatInstrument(Instrument):
         )
 
         # in case fieldset depth is smaller than the config min_depth, possible when min_depth config is 0 and fieldset surface is ~ -0.4...
-        grid_depths = fieldset.U.grid.depth
+        grid_depths = fieldset.U.grid.z
         if len(grid_depths) > 1:
             _grid_edge_margin = 1e-3 * abs(grid_depths[-1] - grid_depths[-2])
         else:
