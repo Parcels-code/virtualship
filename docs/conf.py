@@ -58,6 +58,7 @@ html_static_path = ["_static"]
 myst_enable_extensions = [
     "colon_fence",
 ]
+myst_heading_anchors = 4
 
 intersphinx_mapping = {
     "python": ("https://docs.python.org/3", None),

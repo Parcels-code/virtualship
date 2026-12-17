@@ -54,7 +54,7 @@ maxdepth: 1
 letter.ipynb
 ../../assignments/case_studies_virtualship.ipynb
 ../../assignments/Research_proposal_intro.ipynb
-../../assignments/Research_proposal_only.ipynb
+../../assignments/Research_Proposal_only.ipynb
 ../../assignments/Virtualship_research_proposal.ipynb
 ../../assignments/sciencecommunication_assignment.ipynb
 ../../assignments/Code_of_conduct.ipynb

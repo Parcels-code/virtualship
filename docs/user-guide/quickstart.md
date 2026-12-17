@@ -188,7 +188,7 @@ Small simulations (e.g. small space-time domains and fewer instrument deployment
 
 Why not browse through previous real-life [blogs and expedition reports](./assignments/sail_the_ship.md#reporting) in the meantime?!
 
-#### Encountering 'real-life challenges' during the expediton (configurable)
+### Encountering 'real-life challenges' during the expediton (configurable)
 
 By default, VirtualShip will have a smooth sailing experience, but to enhance authenticity, VirtualShip can be configured to encounter 'real-life challenges' during the expedition. These are simulated 'problems' that can occur during real-life oceanographic expeditions (e.g. instrument and/or equipment failure, logistical challenges etc.) and may require your intervention to ensure your expedition schedule can continue.
 
@@ -198,7 +198,7 @@ The real-life challenges can be configured by setting the difficulty level (`--d
 For maximum authenticity, you can set `--difficulty-level hard`, which will scale the number of problems encountered by the complexity of your expedition (longer duration, more waypoints, more instruments will lead to more problems). `--difficulty-level` medium will limit the number of problems to a maximum of 2, regardless of the expedition complexity.
 ```
 
-#### Using pre-downloaded data (optional)
+### Using pre-downloaded data (optional)
 
 By default, VirtualShip will stream data 'on-the-fly' from the Copernicus Marine Data Store, meaning no prior data download is necessary. However, if you prefer to use pre-downloaded data instead (e.g. due to limited internet connection or wanting to use different input data) you can do so by running `virtualship run EXPEDITION_NAME --from-data <PATH_TO_DATA_DIR>`.
 

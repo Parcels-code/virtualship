@@ -17,13 +17,13 @@ As a general rule of thumb the two different products span different periods acr
 The ethos for automated dataset selection in `virtualship run` is to prioritise the Reanalysis/Hindcast products where possible (the 'work horse'), and then fill the near-present (and near-future) temporal range with the Analysis & Forecast products.
 ```
 
-### Data availability
+## Data availability
 
 The following tables summarise which Copernicus product is selected by `virtualship run` per combination of time period and variable (see legend below).
 
 For biogeochemical variables `ph` and `phyc`, monthly products are required for the hindcast period. For all other variables, daily products are available.
 
-#### Physical products
+### Physical products
 
 | Period                            | Dataset ID                                     | Temporal Resolution | Typical Years Covered                 | Variables                  |
 | :-------------------------------- | :--------------------------------------------- | :------------------ | :------------------------------------ | :------------------------- |
@@ -34,7 +34,7 @@ For biogeochemical variables `ph` and `phyc`, monthly products are required for 
 
 ---
 
-#### Biogeochemical products
+### Biogeochemical products
 
 | Period                        | Dataset ID                                 | Temporal Resolution | Typical Years Covered                 | Variables                         | Notes                                  |
 | :---------------------------- | :----------------------------------------- | :------------------ | :------------------------------------ | :-------------------------------- | :------------------------------------- |
@@ -54,7 +54,7 @@ For biogeochemical variables `ph` and `phyc`, monthly products are required for 
 * Certain BGC variables (`ph`, `phyc`) are only available as monthly products in the hindcast period.
 ```
 
-##### Copernicus Marine Service variables legend
+#### Copernicus Marine Service variables legend
 
 | Variable Code | Full Variable Name                                            | Category       |
 | :------------ | :------------------------------------------------------------ | :------------- |
