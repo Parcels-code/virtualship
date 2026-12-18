@@ -34,7 +34,7 @@ dependencies = [
     "copernicusmarine>=2.2.2",
     "yaspin",
     "textual",
-    "parcels>=4",
+    "parcels==4.0.5",
 ]
 
 [project.urls]
