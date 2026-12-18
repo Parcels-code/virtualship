@@ -284,7 +284,7 @@ class Instrument(abc.ABC):
             else None
         )
 
-        return copernicusmarine.open_dataset(
+        ds = copernicusmarine.open_dataset(
             dataset_id=product_id,
             minimum_longitude=min_lon,
             maximum_longitude=max_lon,
@@ -298,6 +298,11 @@ class Instrument(abc.ABC):
             coordinates_selection_method="outside",
             vertical_axis="elevation",
         )
+        # Parcels expects the vertical dimension to be called 'depth'
+        # elevation values are negative (positive up) for copernicusmarine datasets
+        ds = ds.rename({"elevation": "depth"})
+        ds["depth"].attrs.update({"units": "m", "axis": "Z", "positive": "up"})
+        return ds
 
     def _get_local_ds(self, files: list[Path]) -> xr.Dataset:
         """Get local dataset for direct ingestion."""
