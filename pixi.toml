@@ -30,7 +30,7 @@ pyyaml = "*"
 copernicusmarine = ">=2.2.2"
 yaspin = "*"
 textual = "*"
-parcels = ">=4"
+parcels = "==4.0.5"
 
 [dependencies]
 virtualship = { path = "." }
@@ -49,7 +49,7 @@ cartopy = "*"
 shapely = "*"
 geopandas = "*"
 scipy = "*"
-parcels = ">=4"
+parcels = "==4.0.5"
 
 [feature.py311.dependencies]
 python = "3.11.*"
