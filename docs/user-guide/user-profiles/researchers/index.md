@@ -50,7 +50,7 @@ conda activate virtualship
 If you prefer a local (or institutional server/HPC) installation, the following commands will create a new Pixi project in a folder called `virtualship` and install the software from the conda-forge channel:
 
 ```bash
-# initialise a new Pixi project 
+# initialise a new Pixi project
 pixi init
 
 # add virtualship to the project

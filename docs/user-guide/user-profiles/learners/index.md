@@ -104,7 +104,7 @@ If your instructor has asked you to install the software on your own computer (o
 mkdir virtualship
 cd virtualship
 
-# initialise a new Pixi project 
+# initialise a new Pixi project
 pixi init
 
 # add the software to the project

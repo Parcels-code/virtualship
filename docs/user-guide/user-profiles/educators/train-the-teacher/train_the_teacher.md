@@ -114,6 +114,7 @@ We also offer a [Binder workspace](https://mybinder.org/v2/gh/Parcels-code/virtu
 ### Option 1) Local installation
 
 #### Using Conda
+
 Students can install the `VirtualShip` software on their own devices using `conda` from the command line:
 
 ```bash
@@ -135,7 +136,7 @@ Students can install the `VirtualShip` software on their own devices using `pixi
 mkdir virtualship
 cd virtualship
 
-# initialise a new Pixi project 
+# initialise a new Pixi project
 pixi init
 
 # add virtualship to the project

@@ -68,7 +68,8 @@ pixi init
 pixi add virtualship
 pixi shell
 ```
-which creates a Pixi project in the directory with the latest version of `virtualship`. Running `pixi shell` activates the virtual environment. 
+
+which creates a Pixi project in the directory with the latest version of `virtualship`. Running `pixi shell` activates the virtual environment.
 
 For a development installation (using Pixi), please follow the instructions detailed in the [contributing page](https://virtualship.readthedocs.io/en/latest/contributing/index.html).
 
