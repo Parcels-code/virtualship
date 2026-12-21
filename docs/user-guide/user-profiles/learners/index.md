@@ -75,7 +75,35 @@ The free tier of GitHub Codespaces gives each account a limited number of hours 
 
 #### Option 2: install the software locally
 
+##### Using Pixi (recommended)
+
 ```{note}
+The instructions below use the [Pixi package manager](https://pixi.sh/latest/) to install the software. If you don't have Pixi installed, see the [installation guide](https://pixi.sh/latest/installation/). Also, see [here](https://pixi.sh/latest/getting_started/) for a guide to getting started with Pixi.
+```
+
+If your instructor has asked you to install the software on your own computer (or an institutional server) instead, you can create a new Pixi project with `VirtualShip` installed as follows:
+
+```bash
+# create a new directory for the project and move into it
+mkdir virtualship
+cd virtualship
+
+# initialise a new Pixi project
+pixi init
+
+# add the software to the project
+pixi add virtualship
+
+# activate the environment
+pixi shell
+```
+
+This creates a Pixi project in the `virtualship` folder with the latest version of the `VirtualShip` software installed. To use `VirtualShip` again later, run `pixi shell` from the same directory.
+
+##### Using Conda
+
+```{note}
+If for some reason installation with Pixi is not possible, you can alternatively install the `VirtualShip` software on your own devices using `conda` from the command line:
 The instructions below use the [conda package manager](https://docs.conda.io/en/latest/) to install the software. If you don't have conda installed, you can download it from [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Also, see [here](https://docs.conda.io/projects/conda/en/stable/user-guide/getting-started.html) for a guide to using conda.
 ```
 
