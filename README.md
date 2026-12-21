@@ -48,7 +48,7 @@ Along the way, users will encounter realistic problems that may occur during an 
 
 ## Installation
 
-### With Pixi
+### With Pixi (recommended)
 
 Ensure you have installed [Pixi.](https://pixi.prefix.dev/latest/installation/) Navigate to and run the following in the directory where you want to use VirtualShip:
 
@@ -62,7 +62,7 @@ which creates a Pixi project in the directory with the latest version of `virtua
 
 ### With Conda
 
-For a normal installation using Conda do:
+If for some reason installation with Pixi is not possible, you can alternatively install the `VirtualShip` software on your own devices using `conda` from the command line:
 
 ```bash
 conda create -n ship -c conda-forge virtualship

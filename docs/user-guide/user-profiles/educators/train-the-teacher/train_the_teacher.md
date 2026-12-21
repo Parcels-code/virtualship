@@ -113,7 +113,7 @@ We also offer a [Binder workspace](https://mybinder.org/v2/gh/Parcels-code/virtu
 
 ### Option 1) Local installation
 
-#### Using Pixi
+#### Using Pixi (recommended)
 
 ```{note}
 The instructions below use the [Pixi package manager](https://pixi.sh/latest/) to install the software. Students will need to install Pixi, see the [installation guide](https://pixi.sh/latest/installation/). Also, see [here](https://pixi.sh/latest/getting_started/) for a guide to getting started with Pixi.
@@ -140,7 +140,7 @@ This creates a Pixi project in the `virtualship` folder with the latest version 
 
 #### Using Conda
 
-Students can install the `VirtualShip` software on their own devices using `conda` from the command line:
+If for some reason installation with Pixi is not possible, students can alternatively install the `VirtualShip` software on their own devices using `conda` from the command line:
 
 ```bash
 # create a new conda environment called 'virtualship' and install the software from the conda-forge channel
