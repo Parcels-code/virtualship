@@ -48,6 +48,8 @@ Along the way, users will encounter realistic problems that may occur during an 
 
 ## Installation
 
+### With Conda
+
 For a normal installation using Conda do:
 
 ```bash
@@ -56,6 +58,17 @@ conda activate ship
 ```
 
 which creates an environment named `ship` with the latest version of `virtualship`. You can replace `ship` with any name you like.
+
+### With Pixi
+
+Ensure you have installed [Pixi.](https://pixi.prefix.dev/latest/installation/) Navigate to and run the following in the directory where you want to use VirtualShip:
+
+```bash
+pixi init
+pixi add virtualship
+pixi shell
+```
+which creates a Pixi project in the directory with the latest version of `virtualship`. Running `pixi shell` activates the virtual environment. 
 
 For a development installation (using Pixi), please follow the instructions detailed in the [contributing page](https://virtualship.readthedocs.io/en/latest/contributing/index.html).
 

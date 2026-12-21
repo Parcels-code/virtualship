@@ -33,6 +33,8 @@ Once you have installed the software, you can get started by following the [Quic
 
 ### Local installation
 
+#### Using Conda
+
 If you prefer a local (or institutional server/HPC) installation, the following commands will create a new conda environment called virtualship and install the software from the conda-forge channel:
 
 ```bash
@@ -42,6 +44,23 @@ conda create -n virtualship -c conda-forge virtualship
 # activate the environment
 conda activate virtualship
 ```
+
+#### Using Pixi
+
+If you prefer a local (or institutional server/HPC) installation, the following commands will create a new Pixi project in a folder called `virtualship` and install the software from the conda-forge channel:
+
+```bash
+# initialise a new Pixi project 
+pixi init
+
+# add virtualship to the project
+pixi add virtualship
+
+# activate the environment
+pixi shell
+```
+
+To use VirtualShip again later, run `pixi shell` from the same folder.
 
 ### GitHub Codespaces
 
