@@ -300,6 +300,7 @@ class Instrument(abc.ABC):
         )
         # Parcels expects the vertical dimension to be called 'depth'
         # elevation values are negative (positive up) for copernicusmarine datasets
+        # Can be removed once Parcels v4.0.6 is released (with fix https://github.com/Parcels-code/Parcels/pull/3141)
         ds = ds.rename({"elevation": "depth"})
         ds["depth"].attrs.update({"units": "m", "axis": "Z", "positive": "up"})
         return ds
