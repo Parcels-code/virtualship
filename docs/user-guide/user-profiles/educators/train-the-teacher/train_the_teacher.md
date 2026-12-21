@@ -113,23 +113,13 @@ We also offer a [Binder workspace](https://mybinder.org/v2/gh/Parcels-code/virtu
 
 ### Option 1) Local installation
 
-#### Using Conda
-
-Students can install the `VirtualShip` software on their own devices using `conda` from the command line:
-
-```bash
-# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
-conda create -n virtualship -c conda-forge virtualship
-
-# activate the environment
-conda activate virtualship
-```
-
-This creates an environment named `virtualship` with the latest version of the `VirtualShip` software installed. Students can then run the software from the command line in this environment.
-
 #### Using Pixi
 
-Students can install the `VirtualShip` software on their own devices using `pixi` from the command line:
+```{note}
+The instructions below use the [Pixi package manager](https://pixi.sh/latest/) to install the software. Students will need to install Pixi, see the [installation guide](https://pixi.sh/latest/installation/). Also, see [here](https://pixi.sh/latest/getting_started/) for a guide to getting started with Pixi.
+```
+
+ After installing Pixi, students can install the `VirtualShip` software on their own devices by running the following in the command line:
 
 ```bash
 # create a new folder for the project and move into it
@@ -146,7 +136,20 @@ pixi add virtualship
 pixi shell
 ```
 
-This creates a Pixi project in the `virtualship` folder with the latest version of the `VirtualShip` software installed. Students can then run the software from the command line in this environment. To use it again later, they should run `pixi shell` from the same folder. Students need to [install Pixi](https://pixi.prefix.dev/latest/installation/) beforehand.
+This creates a Pixi project in the `virtualship` folder with the latest version of the `VirtualShip` software installed. Students can then run the software from the command line in this environment. To use it again later, they should run `pixi shell` from the same folder. 
+
+#### Using Conda
+Students can install the `VirtualShip` software on their own devices using `conda` from the command line:
+
+```bash
+# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
+conda create -n virtualship -c conda-forge virtualship
+
+# activate the environment
+conda activate virtualship
+```
+
+This creates an environment named `virtualship` with the latest version of the `VirtualShip` software installed. Students can then run the software from the command line in this environment.
 
 ```{tip}
 If you have access to a computer lab, you may also consider installing the software on the those machines. This is similar to a local installation but can bring similar benefits to a cloud-based environment (i.e. the environment is prepared ahead of the lesson, each student has the same resources), but with less flexibility for students to work from home or on their own devices.

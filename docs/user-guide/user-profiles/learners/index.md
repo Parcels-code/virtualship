@@ -75,22 +75,6 @@ The free tier of GitHub Codespaces gives each account a limited number of hours 
 
 #### Option 2: install the software locally
 
-##### Using Conda
-
-```{note}
-The instructions below use the [conda package manager](https://docs.conda.io/en/latest/) to install the software. If you don't have conda installed, you can download it from [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Also, see [here](https://docs.conda.io/projects/conda/en/stable/user-guide/getting-started.html) for a guide to using conda.
-```
-
-If your instructor has asked you to install the software on your own computer (or an institutional server) instead, you can create a new conda environment with `VirtualShip` installed as follows:
-
-```bash
-# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
-conda create -n virtualship -c conda-forge virtualship
-
-# activate the environment
-conda activate virtualship
-```
-
 ##### Using Pixi
 
 ```{note}
@@ -114,7 +98,23 @@ pixi add virtualship
 pixi shell
 ```
 
-To use `VirtualShip` again later, run `pixi shell` from the same directory.
+This creates a Pixi project in the `virtualship` folder with the latest version of the `VirtualShip` software installed. To use `VirtualShip` again later, run `pixi shell` from the same directory.
+
+##### Using Conda
+
+```{note}
+The instructions below use the [conda package manager](https://docs.conda.io/en/latest/) to install the software. If you don't have conda installed, you can download it from [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Also, see [here](https://docs.conda.io/projects/conda/en/stable/user-guide/getting-started.html) for a guide to using conda.
+```
+
+If your instructor has asked you to install the software on your own computer (or an institutional server) instead, you can create a new conda environment with `VirtualShip` installed as follows:
+
+```bash
+# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
+conda create -n virtualship -c conda-forge virtualship
+
+# activate the environment
+conda activate virtualship
+```
 
 ### 3) Post-processing workspaces
 

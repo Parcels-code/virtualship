@@ -33,19 +33,11 @@ Once you have installed the software, you can get started by following the [Quic
 
 ### Local installation
 
-#### Using Conda
-
-If you prefer a local (or institutional server/HPC) installation, the following commands will create a new conda environment called virtualship and install the software from the conda-forge channel:
-
-```bash
-# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
-conda create -n virtualship -c conda-forge virtualship
-
-# activate the environment
-conda activate virtualship
-```
-
 #### Using Pixi
+
+```{note}
+The instructions below use the [Pixi package manager](https://pixi.sh/latest/) to install the software. If you don't have Pixi installed, see the [installation guide](https://pixi.sh/latest/installation/). Also, see [here](https://pixi.sh/latest/getting_started/) for a guide to getting started with Pixi.
+```
 
 If you prefer a local (or institutional server/HPC) installation, the following commands will create a new Pixi project in a folder called `virtualship` and install the software from the conda-forge channel:
 
@@ -60,7 +52,19 @@ pixi add virtualship
 pixi shell
 ```
 
-To use VirtualShip again later, run `pixi shell` from the same folder.
+This creates a Pixi project in your directory with the latest version of the `VirtualShip` software installed. To use VirtualShip again later, run `pixi shell` from the same folder.
+
+#### Using Conda
+
+If you prefer a local (or institutional server/HPC) installation, the following commands will create a new conda environment called virtualship and install the software from the conda-forge channel:
+
+```bash
+# create a new conda environment called 'virtualship' and install the software from the conda-forge channel
+conda create -n virtualship -c conda-forge virtualship
+
+# activate the environment
+conda activate virtualship
+```
 
 ### GitHub Codespaces
 
