@@ -17,11 +17,12 @@ jobs:
 
     steps:
       - name: Check out virtualship-workspace
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Parcels-code/virtualship-workspace
           token: ${{ secrets.WORKSPACE_PR_TOKEN }}
           path: workspace
+          persist-credentials: false
 
       - name: Update the VirtualShip release tag
         env:
@@ -52,7 +53,7 @@ jobs:
           PY
 
       - name: Create pull request
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           token: ${{ secrets.WORKSPACE_PR_TOKEN }}
           path: workspace
