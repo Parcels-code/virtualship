@@ -1,0 +1,68 @@
+# Runs when a new VirtualShip release is published, and updates the version used by the virtualship-workspace devcontainer in the postCreateCommand
+# Replaces the pinned VirtualShip version (in virtualship-workspace) with the tag of the release that triggered this workflow.
+# Creates (or updates if already existing for the same virtualship version) a pull request on a new branch in the virtualship-workspace repository with the updated version for review
+
+name: Update virtualship-workspace version
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  update-workspace:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out virtualship-workspace
+        uses: actions/checkout@v4
+        with:
+          repository: Parcels-code/virtualship-workspace
+          token: ${{ secrets.WORKSPACE_PR_TOKEN }}
+          path: workspace
+
+      - name: Update the VirtualShip release tag
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          file = Path("workspace/.devcontainer/devcontainer.json")
+          text = file.read_text()
+
+          pattern = re.compile(
+              r"(git\+https://github\.com/Parcels-code/virtualship\.git@)[^&\s\"']+"
+          )
+          updated, count = pattern.subn(
+              lambda match: match.group(1) + os.environ["RELEASE_TAG"],
+              text,
+          )
+
+          if count != 1:
+              raise SystemExit(
+                  f"Expected to find the VirtualShip install URL once; found it {count} times."
+              )
+
+          file.write_text(updated)
+          PY
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.WORKSPACE_PR_TOKEN }}
+          path: workspace
+          branch: automation/update-virtualship-version
+          delete-branch: true
+          add-paths: .devcontainer/devcontainer.json
+          commit-message: "Update VirtualShip to ${{ github.event.release.tag_name }}"
+          title: "Update VirtualShip to ${{ github.event.release.tag_name }}"
+          body: |
+            A new VirtualShip release has been published: ${{ github.event.release.html_url }}
+
+            This PR updates the version used by `.devcontainer/devcontainer.json`.
+            Review the change before merging.
